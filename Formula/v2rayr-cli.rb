@@ -1,25 +1,25 @@
 class V2rayrCli < Formula
   desc "Terminal-based V2Ray/Xray client"
   homepage "https://art4man.github.io/v2rayR-cli/"
-  version "0.5.1"
+  version "0.5.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/Art4Man/v2rayR-cli/releases/download/v0.5.1/v2rayr-cli-aarch64-apple-darwin.tar.gz"
-      sha256 "a7a8d6a2fc60035b9df0a4d173cc9b795efdaf429db25c72cdb2e48118b57d99"
+      url "https://github.com/Art4Man/v2rayR-cli/releases/download/v0.5.2/v2rayr-cli-aarch64-apple-darwin.tar.gz"
+      sha256 "676cc3427964fcb7178cecd621749d2b4fe045fa0aad7bb0a43d6d65f844f49d"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Art4Man/v2rayR-cli/releases/download/v0.5.1/v2rayr-cli-x86_64-apple-darwin.tar.gz"
-      sha256 "fa610aadf043e920ea9f39016489e35b13c1c5efc91196be2cca70c98d09845b"
+      url "https://github.com/Art4Man/v2rayR-cli/releases/download/v0.5.2/v2rayr-cli-x86_64-apple-darwin.tar.gz"
+      sha256 "6c913ed5c538ac4d88d2ef8ca9ee301285d1b17b4449422194badaedc98c0cbd"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/Art4Man/v2rayR-cli/releases/download/v0.5.1/v2rayr-cli-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b9a2de15296670a48f2a95cf8ad4ca904398a3ace39ac5f8194aa65137ebe3ee"
+      url "https://github.com/Art4Man/v2rayR-cli/releases/download/v0.5.2/v2rayr-cli-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b9202da8833bef0125569f80cad8b9e2ff04ce2317d5a970d95bf3f8f8f6b13b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/Art4Man/v2rayR-cli/releases/download/v0.5.1/v2rayr-cli-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "5fd97717e4f52eab04beb484a94fc9b82f89571f34c876107402495b6aa9446d"
+      url "https://github.com/Art4Man/v2rayR-cli/releases/download/v0.5.2/v2rayr-cli-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "50b9f4421b4d0da4c271b5d1992a818b465fd9545297c3d818d21329dde3ea31"
     end
   end
   license "GPL-3.0"
